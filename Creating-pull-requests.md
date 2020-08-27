@@ -16,14 +16,19 @@ This step is applicable if you've been added as a contributor to the repository.
 
 **Step 3:** Navigate to GitHub. Once you select your branch on GitHub you will an option to open a pull request. 
 
-[IMAGE]
-[IMAGE]
+![Creating a pull request](img/wiki/pull-req.png)
+
+![Pull Request section](img/wiki/creating-pull-req.png)
 
 
 **Notes:**
 If you want to view your pull requests, you can do so from the 'Pull Requests' tab in the navbar. 
 
-[IMAGE]
+![Pull request navbar](img/wiki/pull-req-navbar.png)
+
+If you wish to change your existing pull request, you can close it and open a new one. 
+
+![Closing pull request](img/wiki/close-pull-req.png) 
 
 ## Creating a fork to open a pull request
 
@@ -32,7 +37,8 @@ If you want to view your pull requests, you can do so from the 'Pull Requests' t
 **Step 2:** Create a branch on your work and push to your forked repo. 
 
 **Step 3:** Navigate to the forked repo on GitHub. You should see a button to create a pull request on the main page.  
-[IMAGE]
+
+![Forked repo](img/wiki/forked-pull.png)
 
 **Next Steps:** Follow the images shown in the previous section under Step 3 to create a pull request. 
 
