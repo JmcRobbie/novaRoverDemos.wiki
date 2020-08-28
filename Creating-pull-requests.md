@@ -15,19 +15,21 @@ This step is applicable if you've been added as a contributor to the repository.
 **Step 2:** Push the code to the origin. 
 
 **Step 3:** Navigate to GitHub. Once you select your branch on GitHub you will an option to open a pull request. 
+<kbd>
+<img src="https://github.com/JmcRobbie/novaRoverDemos/blob/master/img/wiki/pull-req.png" width="800" style="padding: 10px">
+</kbd> 
 
-![Creating a pull request](img/wiki/pull-req.png)
+<kbd>
+<img src="https://github.com/JmcRobbie/novaRoverDemos/blob/master/img/wiki/creating-pull-req.png" width="800">
+</kbd>
 
-![Pull request section](img/wiki/creating-pull-req.png)
 
-**Notes:**
+#### Notes:
 If you want to view your pull requests, you can do so from the 'Pull Requests' tab in the navbar. 
 
-![Pull request navbar](img/wiki/pull-req-navbar.png)
-
-If you wish to change your existing pull request, you can close it and open a new one. 
-
-![Closing pull request](img/wiki/close-pull-req.png) 
+<kbd>
+<img src="https://github.com/JmcRobbie/novaRoverDemos/blob/master/img/wiki/pull-req-navbar.png" width="800">
+</kbd>
 
 ## Creating a fork to open a pull request
 
@@ -37,7 +39,9 @@ If you wish to change your existing pull request, you can close it and open a ne
 
 **Step 3:** Navigate to the forked repo on GitHub. You should see a button to create a pull request on the main page.  
 
-![Forked repo](img/wiki/forked-pull.png)
+<kbd>
+<img src="https://github.com/JmcRobbie/novaRoverDemos/blob/master/img/wiki/forked-pull.jpg" width="800">
+</kbd>
 
 **Next Steps:** Follow the images shown in the previous section under Step 3 to create a pull request. 
 
