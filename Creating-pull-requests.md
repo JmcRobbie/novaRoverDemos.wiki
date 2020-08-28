@@ -18,8 +18,7 @@ This step is applicable if you've been added as a contributor to the repository.
 
 ![Creating a pull request](img/wiki/pull-req.png)
 
-![Pull Request section](img/wiki/creating-pull-req.png)
-
+![Pull request section](img/wiki/creating-pull-req.png)
 
 **Notes:**
 If you want to view your pull requests, you can do so from the 'Pull Requests' tab in the navbar. 
